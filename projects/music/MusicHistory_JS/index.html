@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>YouTube Music History Analyzer</title>
+        <link rel="stylesheet" href="stylesApp.css">
+    </head>
+    <body>
+        <header>
+            <h1>YouTube Music History Analyzer</h1>
+            <p>My Python project, recreated in JavaScript</p>
+        </header>
+        <main>
+            <p><a href="../index.html">Back to Project</a> <a href="../../../projects.html">Back to Portfolio</a> <a href="../../../index.html">Back to Main</a></p>
+        <section>
+            <h2>Choose Listening History</h2>
+            <p>Use my included listening history, or upload a CSV of your own.</p>
+            <label for="history">Upload Google Takeout CSV (optional)</label>
+            <input type="file" id="history" accept=".csv,text/csv">
+            <button type="button" id="sample">Use My History</button>
+            <p id="source" aria-live="polite">Using included sample history</p>
+        </section>
+        <section>
+            <h2>Filters</h2>
+            <label for="artist">Artist name (optional)</label>
+            <input type="text" id="artist" placeholder="Search for an artist">
+            <div class="dates">
+                <div><label for="start">Start date</label><input type="date" id="start"></div>
+                <div><label for="end">End date</label><input type="date" id="end"></div>
+            </div>
+            <label for="report">Report</label>
+            <select id="report">
+                <option value="songs">Top Songs</option>
+                <option value="artists">Top Artists</option>
+                <option value="activity">Listening Activity</option>
+                <option value="records">Listening Records</option>
+            </select>
+            <label for="period">Activity grouped by</label>
+            <select id="period">
+                <option value="day">Day</option>
+                <option value="month" selected>Month</option>
+                <option value="year">Year</option>
+            </select>
+            <div class="actions">
+                <button type="button" id="analyze">Show Results</button>
+                <button type="button" id="reset">Reset Filters</button>
+                <button type="button" id="download">Download Report CSV</button>
+            </div>
+        </section>
+        <section>
+            <h2>Results</h2>
+            <p id="status" aria-live="polite">Loading...</p>
+            <div class="table-wrap"><table><thead id="head"></thead><tbody id="body"></tbody></table></div>
+            <p class="note">Showing up to 25 ranked results or 100 listening records. Downloads include all matching report rows.</p>
+        </section>
+    </main>
+    <footer>First-semester project showcase</footer>
+    <script src="sample-data.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>

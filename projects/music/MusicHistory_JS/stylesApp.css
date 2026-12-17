@@ -1,0 +1,72 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f8;
+    color: #243445;
+    margin: 0;
+    line-height: 1.5;
+}
+p a {
+    background-color: #243445;
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+    border-radius: 6px;
+    display: block;
+    margin-top: 10px;
+    transition: background-color .2s;
+}
+p a:hover{
+    background-color: #176e79;
+}
+header, footer {
+    background: #243445;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+header h1 { margin-bottom: 4px; }
+main { max-width: 850px; margin: 20px auto; padding: 0 15px; }
+section {
+    background: white;
+    padding: 22px;
+    border: 1px solid #dce2e8;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+h2 { margin-top: 0; }
+label { display: block; margin-top: 12px; font-weight: bold; }
+input, select {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #b7c5d0;
+    border-radius: 6px;
+}
+.dates { display: flex; gap: 16px; }
+.dates div { flex: 1; min-width: 0; }
+.actions { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 18px; }
+button {
+    background: #243e57;
+    color: white;
+    border: 0;
+    border-radius: 8px;
+    padding: 12px 18px;
+    margin-top: 12px;
+    cursor: pointer;
+    transition: background-color .2s;
+}
+button:hover, button:focus-visible { background: #168b94; }
+a { color: #176e79; }
+.table-wrap { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; }
+th, td { border: 1px solid #dce2e8; padding: 9px; text-align: left; }
+th { background: #e8eff4; }
+tr:nth-child(even) { background: #f7f9fb; }
+.note { font-size: 13px; color: #596777; }
+@media (max-width: 600px) {
+    .dates { flex-direction: column; gap: 0; }
+    section { padding: 16px; }
+    .actions button { width: 100%; }
+}

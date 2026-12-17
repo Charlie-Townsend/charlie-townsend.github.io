@@ -1,0 +1,110 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f1f1f1;
+    color: #222;
+    line-height: 1.5;
+}
+header {
+    background-color: #26374a;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+header h1 { margin-bottom: 5px; }
+nav {
+    background-color: #dce5ee;
+    text-align: center;
+    padding: 12px;
+}
+nav a {
+    color: #26374a;
+    margin: 0 12px;
+    text-decoration: none;
+    font-weight: bold;
+}
+nav a:hover { text-decoration: underline; }
+main {
+    max-width: 850px;
+    margin: 20px auto;
+    padding: 0 15px;
+}
+section {
+    background: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border: 1px solid #ddd;
+}
+#button {
+
+    background-color: #243445;
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+    border-radius: 6px;
+    margin-top: 10px;
+    transition: background-color .2s;
+}
+#button:hover{
+    background-color: #176e79;
+}
+.otherbutton {
+    background-color: #176e79;
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+    border-radius: 6px;
+    /* margin-top: 10px; */
+    display: inline-block;
+    line-height: 1.2;
+}
+article {
+    border: 1px solid #ccc;
+    padding: 15px;
+    margin-bottom: 15px;
+    background: #fafafa;
+}
+article h3 { margin-top: 0; }
+a { color: #155c91; }
+footer {
+    background: #26374a;
+    color: white;
+    text-align: center;
+    padding: 12px;
+}
+.app {
+    transition: background-color 0.3s ease, transform 0.2s ease;
+     position: relative !important; /* Traps the shine inside the button */
+    overflow: hidden !important; 
+}
+.app:hover {
+    transform: scale(1.05);
+}
+/* .app::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 60%;
+  height: 100%;
+  background: linear-gradient(
+    120deg,
+    transparent,
+    rgba(255, 255, 255, 0.45),
+    transparent
+  );
+  transform: skewX(-20deg);
+  animation: shine 3s infinite;
+}
+
+@keyframes shine {
+  0% {
+    left: -100%;
+  }
+  20% {
+    left: 150%;
+  }
+  100% {
+    left: 150%;
+  }
+} */
