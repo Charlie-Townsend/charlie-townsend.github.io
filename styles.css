@@ -36,9 +36,9 @@ a {
     margin-right: auto;
 }
 
-/* #header {
-    padding-top: 18px;
-} */
+#header, #footer {
+    max-width: none;
+}
 
 .desktopMenu {
     display: block;
