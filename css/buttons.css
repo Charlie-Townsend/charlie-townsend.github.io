@@ -1,0 +1,51 @@
+/* Organized from your existing CSS. Original values preserved. */
+
+#button {
+
+    background-color: #243445;
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+    border-radius: 6px;
+    margin-top: 10px;
+    transition: background-color .2s;
+}
+
+#button:hover {
+    background-color: #176e79;
+}
+
+.otherbutton {
+    background: #168b94;
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+    border-radius: 6px;
+    font-weight: bold;
+    display: inline-block;
+    line-height: 1.2;
+}
+
+.CTA {
+    background: #168b94;
+    color: white;
+    cursor: pointer;
+    border: none;
+    text-decoration: none;
+    display:inline-block;
+    font-size: 1rem;
+    border-radius: 6px;
+    padding: 12px 24px;
+    font-weight: bold;
+    transition: background-color .25s ease, transform .25s ease, box-shadow .25s ease;
+}
+a.CTA {
+    padding: 6px 12px;
+}
+
+
+.CTA:hover {
+    background: #116e76;
+    transform:scale(1.05);
+    box-shadow: 0 6px 14px rgba(0,0,0,.2);
+}

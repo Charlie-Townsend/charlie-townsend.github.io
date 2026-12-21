@@ -1,0 +1,61 @@
+/* Organized from your existing CSS. Original values preserved. */
+
+.Skills {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+}
+
+.gridHeader {
+    grid-column: 1 / -1;
+}
+
+.gridHeader h2 {
+    margin: 0 0 8px;
+}
+
+.sidebar {
+    display: none;
+}
+
+.skillItem {
+    background: #e8eff4;
+    border-left: 4px solid #168b94;
+    border-radius: 5px;
+    padding: 16px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.skillItem p {
+    margin: 0 0 6px;
+    font-weight: bold;
+}
+
+.skillItem i {
+    margin: 0 4px;
+    color: #243e57;
+}
+
+.footer {
+    grid-column: 1 / -1;
+    text-align: center;
+    color: #243e57;
+}
+
+@media (max-width: 710px) {
+.Skills {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 400px) {
+.Skills {
+        grid-template-columns: 1fr;
+    }
+}
+
+.skillItem:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 6px 14px rgba(0,0,0,.15);
+}

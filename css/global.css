@@ -1,0 +1,10 @@
+/* Organized from your existing CSS. Original values preserved. */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    
+}

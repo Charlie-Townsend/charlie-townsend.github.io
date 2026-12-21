@@ -1,0 +1,78 @@
+/* Organized from your existing CSS. Original values preserved. */
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f1f1f1;
+    color: #222;
+    line-height: 1.5;
+}
+
+header {
+    background-color: #26374a;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    padding-bottom: 0.5rem;
+}
+
+header h1 { margin-bottom: 5px; }
+
+nav {
+    background-color: #dce5ee;
+    text-align: center;
+    padding: 13px;
+}
+
+nav a {
+    color: #26374a;
+    margin: 0 12px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.1rem;
+    
+    border-radius: 9px;
+    padding: 10px 18px;
+    box-shadow: 0 6px 14px rgba(0,0,0,.15);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+nav a:hover { 
+    box-shadow: 0 3px 3px rgba(0,0,0,.15);
+    background-color: hsl(210, 35%, 85%);
+}
+
+main {
+    max-width: 850px;
+    margin: 20px auto;
+    padding: 0 15px;
+}
+
+section {
+    background: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border: 1px solid #ddd;
+}
+
+article {
+    border: 1px solid #ccc;
+    padding: 15px;
+    margin-bottom: 15px;
+    background: #fafafa;
+}
+
+article h3 { margin-top: 0; }
+
+a { color: #155c91; }
+
+footer {
+    background: #26374a;
+    color: white;
+    text-align: center;
+    padding: 12px;
+}
+
+h2 {
+    text-align: center;
+}
